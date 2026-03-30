@@ -59,7 +59,10 @@ Basket.hasMany(BasketDevice);
 BasketDevice.belongsTo(Basket);
 
 Type.hasMany(Device);
-Device.belongsTo(Type)
+Device.belongsTo(Type);
+
+Brand.hasMany(Device);
+Device.belongsTo(Brand);
 
 Device.hasMany(Rating);
 Rating.belongsTo(Device);
